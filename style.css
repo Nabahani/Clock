@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: salmon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.clock {
+    position: relative;
+    background-color: lightgray;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 5px solid darkgray;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, .7);
+}
+
+.numbers div {
+    position: absolute;
+    font-size: 27px;
+    color: lightgoldenrodyellow;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, .7);
+}
+
+.twelve {
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nine {
+    left: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.six {
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.three {
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+img {
+    position: absolute;
+    width: 70px;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.arrows {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+.arrows:before {
+    content: "";
+    background-color: darkgreen;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, .7);
+    z-index: 2;
+}
+
+.arrows div {
+    background-color: white;
+    height: 120px;
+    width: 7px;
+    border-radius: 50% 50% 0 0;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, .7);
+    position: absolute;
+    bottom: 50%;
+    transform-origin: bottom center;
+}
+
+.arrows .hour {
+    height: 80px;
+    transform: rotate(50deg);
+}
+
+.arrows .second {
+    transform: rotate(90deg);
+    background-color: goldenrod;
+}
